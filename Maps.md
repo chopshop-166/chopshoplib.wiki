@@ -8,7 +8,7 @@ The basic workflow looks like this:
 - Inside a `maps.subsystem` package, create a `FooMap` class for each subsystem apart of `Foo`.
     - Some subsystems, particularly the drive related ones, have (or will have) maps built in to chopshoplib that can be extended or used as is.
 - Have the `FooMap` contain functions to get all of the hardware that the subsystem needs.
-    - Use chopshoplib wrapper classes when possible - `SmartMotorController` instead of `MotorController`, for instance.
+    - Use chopshoplib wrapper classes when possible - for instance, `SmartMotorController` instead of `MotorController`.
     - If something is required that isn't supplied by the wrapper interface, pass it as a function reference.
 - Create two constructors for `FooMap`.
     - The primary constructor should take each argument that gets supplied via the accessor functions.
