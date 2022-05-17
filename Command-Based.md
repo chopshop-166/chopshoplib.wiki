@@ -17,7 +17,7 @@ It provides a handful of abstract functions for the purpose of organizing initia
 In addition, it uses a reflection-based API to look for any variables annotated with `@Autonomous`.
 Any such variables are stored in a `SendableChooser` and sent to the dashboard, allowing the drivers to select an autonomous to use.
 A variable marked as `@Autonomous(defaultAuto=true)` will be set as the default autonomous command.
-Autonomous commands are cancelled when teleoperated mode starts.
+Autonomous commands are cancelled when the teleoperated mode starts.
 This behavior can be overridden by overriding the `getAutoCommand()` function.
 
 Two functions, `resetSubsystems` and `safeStateSubsystems`, are used for resetting sensors and setting subsystems to their safe state.
