@@ -28,6 +28,7 @@ In addition to the regular `SubsystemBase` operations, `SmartSubsystem` also add
 
 - `Resettable` adds a `reset()` function to override, to reset sensors. It can be used as a command with `resetCmd()`.
 - `HasSafeState` adds a `safeState()` function to override, to reset sensors. It can be used as a command with `safeStateCmd()`.
+  It also provides a `stop()` function that creates a command that calls `safeState()`.
 - `Commandable` adds wrappers for common command construction.
 
 Normal subsystems should extend from `SmartSubsystemBase`, instead of WPIlib's `SubsystemBase`, to get these benefits.
